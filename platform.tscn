@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cl10la5t1ao67"]
+
+[ext_resource type="Script" uid="uid://bcai0h0crg78k" path="res://platform.gd" id="1_mi635"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6pv1"]
+size = Vector2(128, 128)
+
+[node name="platform" type="StaticBody2D" unique_id=1528970232 groups=["droppable"]]
+script = ExtResource("1_mi635")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1096134863]
+shape = SubResource("RectangleShape2D_j6pv1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=719209726]
+offset_left = -64.0
+offset_top = -64.0
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 2

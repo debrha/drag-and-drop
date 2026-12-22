@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b68wsgiooyh1m"]
+
+[ext_resource type="PackedScene" uid="uid://c2rx2dm3svs80" path="res://object.tscn" id="1_fruqb"]
+[ext_resource type="PackedScene" uid="uid://cl10la5t1ao67" path="res://platform.tscn" id="2_fk0rv"]
+
+[node name="ComboScene" type="Node2D" unique_id=767573291]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1554955625]
+offset_right = 1154.0
+offset_bottom = 653.0
+color = Color(0, 0.23529412, 0.19607843, 1)
+
+[node name="platform" parent="." unique_id=1528970232 instance=ExtResource("2_fk0rv")]
+position = Vector2(857, 452)
+
+[node name="platform2" parent="." unique_id=2005107257 instance=ExtResource("2_fk0rv")]
+position = Vector2(239, 214)
+
+[node name="object" parent="." unique_id=25750874 instance=ExtResource("1_fruqb")]
+position = Vector2(671, 150)

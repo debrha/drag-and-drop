@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://xinrq7fkev4w"]
+
+[ext_resource type="Texture2D" uid="uid://c7tk5i733cyn0" path="res://BreakoutBackground2Asset 51.png" id="1_2x81d"]
+[ext_resource type="PackedScene" uid="uid://cl10la5t1ao67" path="res://platform.tscn" id="2_ysc6p"]
+[ext_resource type="PackedScene" uid="uid://c2rx2dm3svs80" path="res://object.tscn" id="3_ywwih"]
+
+[node name="DragScene" type="Node2D" unique_id=975392717]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=313119379]
+position = Vector2(606, 234)
+scale = Vector2(1.58, 1.58)
+texture = ExtResource("1_2x81d")
+
+[node name="platform" parent="." unique_id=1528970232 instance=ExtResource("2_ysc6p")]
+position = Vector2(172, 214)
+
+[node name="platform2" parent="." unique_id=138848537 instance=ExtResource("2_ysc6p")]
+position = Vector2(938, 424)
+
+[node name="object" parent="." unique_id=25750874 instance=ExtResource("3_ywwih")]
+position = Vector2(618, 110)

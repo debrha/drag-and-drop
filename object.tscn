@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c2rx2dm3svs80"]
+
+[ext_resource type="Script" uid="uid://ch7muhgoy51ug" path="res://object.gd" id="1_3xuqs"]
+[ext_resource type="Texture2D" uid="uid://dvux6jnsupab7" path="res://BreakoutPotatoAsset 49.png" id="1_l2ofb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j6pv1"]
+radius = 28.071337
+
+[node name="object" type="Node2D" unique_id=25750874 groups=["droppable"]]
+script = ExtResource("1_3xuqs")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=336156589]
+texture = ExtResource("1_l2ofb")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1372505945]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=660414389]
+position = Vector2(-2, 1)
+shape = SubResource("CircleShape2D_j6pv1")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="body_shape_entered" from="Area2D" to="." method="_on_area_2d_body_shape_entered"]
+[connection signal="body_shape_exited" from="Area2D" to="." method="_on_area_2d_body_shape_exited"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]
